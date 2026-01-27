@@ -1,0 +1,1 @@
+puts "Hello, World!" # This line prints "Hello, World!" to the console
